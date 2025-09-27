@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JS Typing Speed Test</title>
+    <script src="script.js" async></script>
+    <link
+      rel="stylesheet"
+      href="//fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,700,700i,900,900i"
+      type="text/css"
+      media="all"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="masthead">
+      <h1>The speed typing test</h1>
+    </header>
+    <main class="main">
+      <article class="intro">
+        <p>
+          The process of measuring typing speed is such that with the start of
+          typing by the user, the timer begins to count!!! And with every typed
+          letter, the user’s text is checked against the displayed text.
+        </p>
+      </article>
+      <!-- .intro -->
+      <section class="test-area">
+        <div class="pattern">Sample text:</div>
+        <div id="origin-text">
+          <p>The text to test.</p>
+        </div>
+        <!-- #origin-text -->
+
+        <div class="test-wrapper">
+          <textarea
+            id="test-area"
+            name="textarea"
+            rows="6"
+            placeholder="By typing the first letter, the timer starts counting."
+          ></textarea>
+        </div>
+        <!-- .test-wrapper -->
+
+        <div class="meta">
+          <section id="clock">
+            <div class="timer">00:00:00</div>
+          </section>
+
+          <button id="reset">Reset</button>
+        </div>
+        <!-- .meta -->
+      </section>
+      <!-- .test-area -->
+    </main>
+  </body>
+</html>
